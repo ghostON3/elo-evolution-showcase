@@ -2,8 +2,17 @@
   "name": "elo-evolution-showcase",
   "version": "1.0.0",
   "description": "Core event-sourcing + hash-chain demo from elo-evolution — the truthkeeper canary",
-  "private": true,
   "type": "module",
+  "license": "MIT",
+  "author": "ghostON3",
+  "keywords": [
+    "event-sourcing",
+    "hash-chain",
+    "append-only",
+    "tamper-detection",
+    "typescript",
+    "elo"
+  ],
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
