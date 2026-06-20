@@ -15,8 +15,13 @@
 git clone https://github.com/ghostON3/elo-evolution-showcase.git
 cd elo-evolution-showcase
 npm install
-npm test
+npm run demo   # live, runnable: log → reducer → derived state → tamper proof
+npm test       # the same capability, asserted (4 tests)
 ```
+
+`npm run demo` builds a real event chain, replays it through the pure reducer
+to derive Elo state, verifies the hash-chain, then tampers with one event and
+proves verification catches it — exits non-zero if the guarantee ever breaks.
 
 Expected output:
 

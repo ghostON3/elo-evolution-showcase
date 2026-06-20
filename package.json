@@ -14,6 +14,7 @@
     "elo"
   ],
   "scripts": {
+    "demo": "vite-node src/demo.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
